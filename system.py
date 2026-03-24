@@ -1,1 +1,1 @@
-print("System OK.")
+print(1 / 0)  # Деление на ноль
